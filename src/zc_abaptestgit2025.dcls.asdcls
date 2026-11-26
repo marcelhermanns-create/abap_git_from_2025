@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_ABAPTESTGIT2025'
+@MappingRole: true
+define role ZC_ABAPTESTGIT2025 {
+  grant select on ZC_ABAPTESTGIT2025
+  where INHERITING CONDITIONS FROM ENTITY ZR_ABAPTESTGIT2025 REPLACING { ROOT WITH _BaseEntity };
+}

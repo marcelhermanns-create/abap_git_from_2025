@@ -1,0 +1,10 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZR_ABAPTESTGIT2025"
+    ],
+    "ASSOCIATED": [
+      "ZR_ABAPTESTGIT2025"
+    ]
+  }
+}

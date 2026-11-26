@@ -1,0 +1,60 @@
+managed implementation in class ZBP_R_ABAPTESTGIT2025 unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_ABAPTESTGIT2025 alias ZrAbaptestgit2025
+persistent table ZABAPTESTGIT2025
+extensible
+draft table ZABPTSTGIT2025_D
+etag master LocalLastChangedAt
+lock master total etag LastChangedAt
+authorization master( global )
+{
+  field ( readonly )
+   UUID,
+   CreatedBy,
+   CreatedAt,
+   LastChangedAt,
+   LastChangedBy,
+   LocalLastChangedAt;
+
+  field ( numbering : managed )
+   UUID;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ZABAPTESTGIT2025 corresponding extensible
+  {
+    UUID = uuid;
+    LatestStepUUID = latest_step_uuid;
+    ProcessName = process_name;
+    RunUUID = run_uuid;
+    MailAddress = mail_address;
+    FactoryClassName = factory_class_name;
+    ExtProcessedObjectID = ext_processed_object_id;
+    ExtProcessedObjectUUID = ext_processed_object_uuid;
+    PayloadJson = payload_json;
+    State = state;
+    StepTotal = step_total;
+    RetryDatetime = retry_datetime;
+    RetryCount = retry_count;
+    DoNotProcessBefore = do_not_process_before;
+    QueueID = queue_id;
+    QueuePos = queue_pos;
+    CreatedBy = created_by;
+    CreatedAt = created_at;
+    LastChangedAt = last_changed_at;
+    LastChangedBy = last_changed_by;
+    LocalLastChangedAt = local_last_changed_at;
+  }
+
+}

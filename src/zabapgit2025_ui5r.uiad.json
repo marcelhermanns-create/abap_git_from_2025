@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "ZABAP_GIT_2025"
+  },
+  "ui5AppDetails": {
+    "appId": "zmh.zabapgit2025"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_74010F0B874A337D8491A07B2AB3D40102A71F3F_TM",
+    "semanticObject": "ZABAP_GIT_2025",
+    "action": "show",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_74010F0B874A337D8491A07B2AB3D40102A71F3F_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "ZABAP_GIT_2025",
+        "subtitle": "show"
+      }
+    }
+  ]
+}

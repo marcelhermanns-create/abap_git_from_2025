@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_ABAPTESTGIT2025'
+@MappingRole: true
+define role ZR_ABAPTESTGIT2025 {
+  grant select on ZR_ABAPTESTGIT2025
+  where TRUE;
+}
